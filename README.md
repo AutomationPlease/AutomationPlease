@@ -4,7 +4,6 @@ Building practical data pipelines, automated reporting systems, and intelligent 
 
 - [LinkedIn](https://www.linkedin.com/in/lawrencewillcox)
 - Dallas-Fort Worth / Austin, Texas
-- lawrencewillcox@gmail.com
 
 # What I Build
 I design and develop **production grade automation and analytics solutions** that turn manual, fragmented processes into reliable, self running systems.
@@ -61,4 +60,4 @@ I'm always interested in conversations around:
 - Building practical, production grade data tools
 - Agentic AI systems and intelligent workflow automation
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/lawrencewillcox) or via email.
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/lawrencewillcox).
